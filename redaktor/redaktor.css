@@ -1,7 +1,7 @@
-@font-face{font-family:"Ysabeau Office";src:url(../fondid/ysabeau-office-latin.woff2) format("woff2");font-weight:1 1000;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(../fondid/nunito-sans-latin.woff2) format("woff2");font-weight:200 1000;font-display:swap}
 :root{color-scheme:dark;--p:#101417;--k:#1a2024;--j:#333d43;--i:#eef1f0;--v:#a9b4b9;--r:#a6cade;scroll-padding-top:120px}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-body{margin:0;background:var(--p);color:var(--i);font:18px/1.45 "Ysabeau Office",Candara,sans-serif}
+body{margin:0;background:var(--p);color:var(--i);font:16.5px/1.5 "Nunito Sans",Avenir,"Segoe UI",sans-serif}
 h1,h2,h3,p,ul,ol{margin:0}ul{list-style:none;padding:0}a{color:var(--r)}
 h2{font-size:1.9rem;font-weight:400;margin-bottom:14px}h3{font-size:1.2rem;font-weight:600;margin:22px 0 10px}
 :focus-visible{outline:3px solid var(--r);outline-offset:2px}

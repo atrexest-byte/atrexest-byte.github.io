@@ -67,9 +67,9 @@ function toonid(c) {
 /* Vesimärk: väike, all paremas nurgas. Heledal taustal tume, tumedal hele. */
 let allkirjaPilt = null;
 async function vesimark(c) {
-  await document.fonts.load('600 40px "Ysabeau Office"');
+  await document.fonts.load('600 40px "Nunito Sans"');
   const g = c.getContext('2d'), s = Math.max(9, Math.round(Math.max(c.width, c.height) * .0115)), aar = Math.round(s * 1.5), tekst = '© ' + A.nimi;
-  g.font = `600 ${s}px "Ysabeau Office",sans-serif`;
+  g.font = `600 ${s}px "Nunito Sans",sans-serif`;
   const h = allkirjaPilt ? s * 2.6 : s, w = allkirjaPilt ? h * allkirjaPilt.width / allkirjaPilt.height : g.measureText(tekst).width, x = c.width - aar - w, y = c.height - aar - h;
   const d = g.getImageData(Math.max(0, x), Math.max(0, y), Math.max(1, w), Math.max(1, h)).data; let l = 0; for (let i = 0; i < d.length; i += 4) l += d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11; l /= d.length / 4;
   const varv = l > 135 ? '#000' : '#fff'; g.save(); g.globalAlpha = l > 135 ? .26 : .3;

@@ -62,7 +62,7 @@ ${alternatiivid}<meta name="author" content="${h(nimi)}">
 <meta name="twitter:card" content="summary_large_image">
 ${avaleht && O.google ? `<meta name="google-site-verification" content="${h(O.google)}">\n` : ''}<meta name="theme-color" content="${pilt?.toon || '#0b1115'}">
 <link rel="icon" href="${juur}ikoon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${juur}ikoon.png">
-<link rel="preload" href="${juur}fondid/ysabeau-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${juur}fondid/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${juur}leht.css${v}">
 ${ld({ '@context': 'https://schema.org', '@graph': andmed })}
 </head>

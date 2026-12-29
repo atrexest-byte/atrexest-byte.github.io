@@ -32,6 +32,7 @@ Kristjan Utsali foto- ja videoportfoolio. Eesti keel on juurkaustas, inglise kee
 - Kuni sisus on mõni `naidis`, on kõik lehed `noindex` ja `sitemap.xml` puudub. Kui näidised on eemaldatud, muutub see ise.
 - Näidisfotod on teiste autorite omad (CC BY 2.0): autor peab jääma nähtavale ja Kristjani nime ega vesimärki neile ei panda.
 - Oma domeeni korral muuda `andmed.js` väljal `aadress` ja ehita uuesti.
+- Kogu lehel on üks font, Nunito Sans (Avenir'i taoline, tippfotograafide lehtede järgi valitud). Nimi, menüü ja jaopealkirjad on õhukesed hõredad suurtähed, muu tekst sama fondiga tavaliselt. Teist fonti juurde ei panda.
 - Tekstid: kasutaja annab mõtte, lõpliku sõnastuse teeb Claude. Uued isiklikud tekstid (näiteks „Minust“) näita enne lehele panekut talle.
 - E-posti ega võtmeid lehele ise ei lisata, need paneb kasutaja redaktoris.
 - Leht peab töötama ka vanas teleribrauseris (Chrome 83) ja Safaris: uuemale CSS-ile (`color-mix`, `inset`, `aspect-ratio`, kerimisanimatsioonid) jääb alati varuvariant. Kontrolli telefoni püsti ja külili, arvutit ning telerit 1920×1080 nooleklahvidega.
